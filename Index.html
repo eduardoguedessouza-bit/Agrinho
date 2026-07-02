@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho 2026 | Inovação e Sustentabilidade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> Agrinho <span>2026</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Alimentando o Futuro com Inovação</h1>
+            <p>Conectando a educação do Paraná à sustentabilidade e às novas tecnologias do campo.</p>
+            <a href="#sobre" class="btn">Conhecer Projeto</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container section">
+        <div class="sobre-grid">
+            <div class="sobre-text">
+                <h2>O que é o Agrinho?</h2>
+                <p>O Programa Agrinho é o maior programa de responsabilidade social do Sistema FAEP/SENAR-PR. Há décadas, ele move escolas públicas e particulares a debaterem temas fundamentais para o desenvolvimento sustentável, cidadania e o papel do agro no nosso dia a dia.</p>
+                <p>Em 2026, nosso foco está na <strong>revolução digital no campo</strong> e em como a inteligência coletiva pode preservar o meio ambiente garantindo a segurança alimentar.</p>
+            </div>
+            <div class="sobre-img">
+                <img src="https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?auto=format&fit=crop&w=600&q=80" alt="Plantação jovem crescendo com tecnologia">
+            </div>
+        </div>
+    </section>
+
+    <section id="pilares" class="bg-light section">
+        <div class="container">
+            <h2 class="text-center">Nossos Pilares em 2026</h2>
+            <div class="card-grid">
+                
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Sustentabilidade</h3>
+                    <p>Práticas agrícolas que protegem o solo, economizam água e preservam a biodiversidade local para as próximas gerações.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>AgroTech</h3>
+                    <p>O uso de drones, sensores IoT e inteligência artificial para otimizar as colheitas e diminuir o desperdício.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Cidadania</h3>
+                    <p>Engajar a comunidade escolar a entender os direitos, deveres e a importância do jovem no desenvolvimento rural.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container section">
+        <h2 class="text-center">Participe do Agrinho 2026</h2>
+        <p class="text-center" style="margin-bottom: 2rem;">Tem um projeto ou dúvida? Envie uma mensagem para a nossa equipe pedagógica.</p>
+        
+        <form class="contato-form" id="agrinhoForm">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" required placeholder="Digite seu nome">
+            </div>
+            <div class="form-group">
+                <label for="escola">Sua Escola / Cidade:</label>
+                <input type="text" id="escola" required placeholder="Ex: Colégio Estadual do Paraná">
+            </div>
+            <div class="form-group">
+                <label for="mensagem">Fale sobre seu projeto:</label>
+                <textarea id="mensagem" rows="5" required placeholder="Descreva brevemente a ideia do seu desenho, redação ou projeto pedagógico..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-block">Enviar Inscrição/Dúvida</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho. Desenvolvido para fins educacionais.</p>
+    </footer>
+
+    <script>
+        document.getElementById('agrinhoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Muito obrigado! Sua mensagem foi simulada com sucesso para o projeto Agrinho 2026.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
